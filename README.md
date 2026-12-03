@@ -32,4 +32,4 @@ Muhammed Jalal
 
 ## Project Status
 
-Under Development 🚀
+Under Development 
